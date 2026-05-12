@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- MAP -->
+
+    <org.osmdroid.views.MapView
+        android:id="@+id/map"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- TOP GLASS PANEL -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#88FFFFFF"
+        android:elevation="4dp">
+
+        <!-- LOGO + TITLE -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:paddingTop="10dp"
+            android:paddingBottom="12dp">
+
+            <!-- ROUND LOGO -->
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="10dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#1A1A1A">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/logo"
+                    android:padding="6dp"
+                    android:scaleType="centerInside"/>
+            </androidx.cardview.widget.CardView>
+
+            <!-- APP TITLE -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Namma Shasane"
+                android:textSize="34sp"
+                android:textStyle="bold"
+                android:textColor="#111111"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="0.04"
+                android:shadowColor="#55000000"
+                android:shadowDx="1"
+                android:shadowDy="1"
+                android:shadowRadius="2"/>
+        </LinearLayout>
+
+        <!-- SEARCH + DASHBOARD -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- ROUNDED SEARCH BAR -->
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                app:cardCornerRadius="18dp"
+                app:cardBackgroundColor="#EEFFFFFF">
+
+                <EditText
+                    android:id="@+id/searchBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:hint="Search inscriptions"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:background="@android:color/transparent"
+                    android:textColor="#000000"
+                    android:textColorHint="#666666"/>
+            </androidx.cardview.widget.CardView>
+
+            <!-- DASHBOARD BUTTON -->
+
+            <Button
+                android:id="@+id/dashboardButton"
+                android:layout_width="wrap_content"
+                android:layout_height="52dp"
+                android:text="Dashboard"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#7E57C2"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- BOTTOM GLASS PANEL -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="18dp"
+        android:paddingEnd="18dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="55dp"
+        android:background="#66FFFFFF">
+
+        <!-- REPORT DAMAGE -->
+
+        <Button
+            android:id="@+id/reportButton"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:text="Report Damage"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#D32F2F"/>
+
+        <!-- SPACE -->
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="wrap_content"/>
+
+        <!-- ADD BUTTON -->
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/addButton"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:contentDescription="Add"
+            app:backgroundTint="#6200EE"
+            app:srcCompat="@android:drawable/ic_input_add"/>
+
+    </LinearLayout>
+
+</FrameLayout>
